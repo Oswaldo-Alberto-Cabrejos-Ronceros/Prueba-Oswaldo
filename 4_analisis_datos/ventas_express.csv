@@ -1,0 +1,51 @@
+id_venta,fecha,categoria,producto,cantidad,precio_unitario,costo_unitario
+V-135,2026-12-15,Periféricos,Mouse Inalámbrico,8.0,120.0,65.0
+V-115,2026-12-01,Periféricos,Teclado Mecánico,3.0,250.0,140.0
+V-111,2026-11-25,Laptops,Laptop Pro 15,3.0,3500.0,2600.0
+V-108,2026-11-28,Redes,Router WiFi 6,8.0,320.0,190.0
+V-109,2026-12-24,Redes,Router WiFi 6,,320.0,190.0
+V-133,26/12/2026,Monitores,Monitor 27 IPS,7.0,1100.0,780.0
+V-132,2026-12-11,,Mouse Inalámbrico,2.0,120.0,65.0
+V-116,22/11/2026,Redes,Router WiFi 6,1.0,320.0,190.0
+V-117,25/11/2026,Monitores,Monitor 27 IPS,3.0,1100.0,780.0
+V-120,2026-12-06,Monitores,Monitor 27 IPS,3.0,1100.0,780.0
+V-134,2026-11-23,Laptops,Laptop Pro 15,1.0,3500.0,2600.0
+V-127,2026-12-27,Periféricos,Teclado Mecánico,5.0,250.0,140.0
+V-103,18/12/2026,,Laptop Pro 15,4.0,3500.0,2600.0
+V-101,2026-11-28,,Router WiFi 6,1.0,320.0,190.0
+V-145,26/12/2026,Redes,Router WiFi 6,6.0,320.0,190.0
+V-106,2026-12-10,Periféricos,Teclado Mecánico,8.0,250.0,140.0
+V-113,2026-11-29,Monitores,Monitor 27 IPS,7.0,1100.0,780.0
+V-118,2026-12-04,Redes,Router WiFi 6,5.0,320.0,190.0
+V-138,09/12/2026,Monitores,Monitor 27 IPS,3.0,1100.0,780.0
+V-142,29/12/2026,Redes,Router WiFi 6,,320.0,190.0
+V-119,2026-11-09,Monitores,Monitor 27 IPS,7.0,1100.0,780.0
+V-143,25/12/2026,Periféricos,Teclado Mecánico,6.0,250.0,140.0
+V-124,2026-12-12,Monitores,Monitor 27 IPS,6.0,1100.0,780.0
+V-136,2026-12-11,Monitores,Monitor 27 IPS,8.0,1100.0,780.0
+V-106,2026-12-10,Periféricos,Teclado Mecánico,8.0,250.0,140.0
+V-102,12/12/2026,,Monitor 27 IPS,5.0,1100.0,780.0
+V-105,2026-12-13,Periféricos,Teclado Mecánico,5.0,250.0,140.0
+V-121,2026-11-29,,Laptop Pro 15,1.0,3500.0,2600.0
+V-114,2026-11-18,Periféricos,Teclado Mecánico,2.0,250.0,140.0
+V-146,2026-12-09,Periféricos,Teclado Mecánico,2.0,250.0,140.0
+V-107,2026-12-05,Periféricos,Teclado Mecánico,5.0,250.0,140.0
+V-125,2026-12-14,Periféricos,Mouse Inalámbrico,1.0,120.0,65.0
+V-130,27/12/2026,Laptops,Laptop Pro 15,5.0,3500.0,2600.0
+V-133,26/12/2026,Monitores,Monitor 27 IPS,7.0,1100.0,780.0
+V-122,24/12/2026,Laptops,Laptop Pro 15,8.0,3500.0,2600.0
+V-128,2026-11-11,Laptops,Laptop Pro 15,5.0,3500.0,2600.0
+V-135,2026-12-15,Periféricos,Mouse Inalámbrico,8.0,120.0,65.0
+V-112,2026-11-29,Laptops,Laptop Pro 15,2.0,3500.0,2600.0
+V-139,2026-12-08,Periféricos,Mouse Inalámbrico,1.0,120.0,65.0
+V-141,2026-11-15,Redes,Router WiFi 6,1.0,320.0,190.0
+V-144,2026-12-26,Redes,Router WiFi 6,6.0,320.0,190.0
+V-140,2026-11-19,Redes,Router WiFi 6,6.0,320.0,190.0
+V-131,2026-11-29,Redes,Router WiFi 6,7.0,320.0,190.0
+V-123,2026-11-22,Monitores,Monitor 27 IPS,8.0,1100.0,780.0
+V-110,2026-12-23,Monitores,Monitor 27 IPS,5.0,1100.0,780.0
+V-104,2026-11-25,Redes,Router WiFi 6,6.0,320.0,190.0
+V-123,2026-11-22,Monitores,Monitor 27 IPS,8.0,1100.0,780.0
+V-137,2026-12-08,Monitores,Monitor 27 IPS,8.0,1100.0,780.0
+V-129,2026-11-12,Periféricos,Teclado Mecánico,6.0,250.0,140.0
+V-126,2026-12-22,Monitores,Monitor 27 IPS,1.0,1100.0,780.0
